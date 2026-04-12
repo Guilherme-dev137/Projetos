@@ -1,2 +1,2 @@
 # Projetos
-Projetos desenvolvidos e concluídos
+Projetos em desenvolvimento e concluídos
